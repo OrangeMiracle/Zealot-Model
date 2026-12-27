@@ -1,0 +1,10 @@
+/.worktree/
+/参考/tripo直出/
+/.local/
+.cache/
+__pycache__/
+*.blend[0-9]*
+*.blend@
+*.bak
+*.tmp
+*.log
