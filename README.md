@@ -107,4 +107,4 @@ Zealot-Model/
 
 本项目采用 [MIT + No Capture 1.1](LICENSE) 许可，在遵守其条件的前提下允许销售。许可文件另含附加声明，使用前请阅读全文。
 
-本项目为非官方爱好者作品，与 FromSoftware 及 Bandai Namco Entertainment 无关，也未获其认可。相关游戏名称与商标归各自权利人所有。
+本项目为非官方爱好者作品，与 Games Workshop Group PLC 无关，也未获其认可。相关游戏名称与商标归各自权利人所有。
