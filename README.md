@@ -45,25 +45,33 @@
 
 ## 下载与打开
 
-1. 下载 [**Zealot-Model-v1.0.0.zip**](https://github.com/OrangeMiracle/Zealot-Model/releases/download/v1.0.0/Zealot-Model-v1.0.0.zip) 并完整解压。
-2. 用 Blender 打开解压根目录中的 `Zealot_final.blend`。
-3. 切换到“材质预览”或“渲染”视图，查看完整材质。
+以下 R03 用法适用于当前仓库的交付模型，不适用于 v1.0.0 压缩包。
+
+1. 克隆仓库，保持 `dist/current/` 内的 `Zealot_final.blend` 与 `textures/` 同级。
+2. 在 Blender 4.5.18 中安装并启用 Jiggle Physics 4.6.4，再打开 [`dist/current/Zealot_final.blend`](dist/current/Zealot_final.blend)。
+3. 切换到“材质预览”视图，查看完整材质。
+4. 将鼠标放在三维视图上，按空格播放，再按一次暂停。
+5. 重置物理：暂停后按 Shift + 左方向键回到第 1 帧，再点 `N` 侧栏 → `Jiggle Physics` → `Global Jiggle Utilities` → `Reset Physics`。
 
 > [!IMPORTANT]
 > `Zealot_final.blend` 与 `textures/` 须放在同一目录，否则贴图会丢失。
 
-克隆仓库时，直接打开 [`dist/current/Zealot_final.blend`](dist/current/Zealot_final.blend) 即可。
+历史版本：[**Zealot-Model-v1.0.0.zip**](https://github.com/OrangeMiracle/Zealot-Model/releases/download/v1.0.0/Zealot-Model-v1.0.0.zip) 是未绑骨的静态模型。完整解压后，用 Blender 打开根目录中的 `Zealot_final.blend`。
 
 ## 模型规格
 
-| 项目 | v1.0.0 |
+| 项目 | R03 |
 |:--|:--|
+| Blender 版本 | 4.5.18 |
 | 网格 | 137 |
 | 三角面 | 29,256 |
 | PBR 贴图文件 | 81 |
 | 特效挂点 | 4 个空物体，`VFX_CandleWick_01` 至 `VFX_CandleWick_04` |
-| 骨骼绑定 | 尚未绑定 |
-| FLVER 导出 | 计划在绑定完成后进行 |
+| 骨骼绑定 | 通用人形绑定，448 根骨 |
+| 物理预览 | Jiggle Physics 4.6.4，3 组共 40 根物理骨 |
+| 单轴限位 | 腰包 60°；`Book_Hanger` 与经书合计 90° |
+| FLVER 导出 | 未完成 |
+| 打包与实机验证 | 未完成 |
 
 > [!NOTE]
 > 本版本是 Blender 模型成品，还不是可直接安装的游戏 Mod。
